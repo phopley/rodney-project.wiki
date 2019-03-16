@@ -4,15 +4,15 @@ These steps will guide you through the process of installing and setting up the 
 
 In the guide we will
 * [Obtain and copy the Ubiquity Robotics Pi image](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#1-obtain-and-copy-the-ubiquity-robotics-pi-image)
-* [Configure and update the image](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#2-configure-and-update-the-image)
-* [Install TensorFlow](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#3-install-tensorflow)
-* [Setup Bluetooth](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#4-setup-bluetooth)
-* [Configure the System](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#5-configure-the-system)
-* [Install Homer Robot Face](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#6-install-homer-robot-face)
-* [Install Voice Applications](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#7-install-voice-applications)
-* [Install ROS pakages used by Rodney](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#8-install-ros-pakages-used-by-rodney)
-* [Setup a Swapfile](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#9-setup-a-swapfile)
-* [Install simple-pid](https://github.com/phopley/rodney-project/blob/master/Pi%20Image/README.md#10-install-simple-pid)
+* [Configure and update the image](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#2-configure-and-update-the-image)
+* [Install TensorFlow](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#3-install-tensorflow)
+* [Setup Bluetooth](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#4-setup-bluetooth)
+* [Configure the System](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#5-configure-the-system)
+* [Install Homer Robot Face](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#6-install-homer-robot-face)
+* [Install Voice Applications](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#7-install-voice-applications)
+* [Install ROS pakages used by Rodney](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#8-install-ros-pakages-used-by-rodney)
+* [Setup a Swapfile](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#9-setup-a-swapfile)
+* [Install simple-pid](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#10-install-simple-pid)
 
 ## Steps
 ### 1. Obtain and copy the Ubiquity Robotics Pi image
