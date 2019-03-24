@@ -154,7 +154,7 @@ The Homer Robot Face ROS package is used to display an animated robot face.
 ```
 $ sudo apt-get install ros-kinetic-homer-robot-face
 ```
-- [ ] There is a problem with a directory path. The code expects the OGRE to be in the directory `/usr/lib/x86_64-linux-gnu/OGRE-1.9.0.` but as you would expect on a Raspberry Pi it's in `/usr/lib/arm-linux-gnueabihf/OGRE-1.9.0.` We can solve this problem by creating a symbolic link
+- [ ] There is a problem with a directory path. The code expects the OGRE to be in the directory `/usr/lib/x86_64-linux-gnu/OGRE-1.9.0` but as you would expect on a Raspberry Pi it's in `/usr/lib/arm-linux-gnueabihf/OGRE-1.9.0` We can solve this problem by creating a symbolic link
 ```
 $ cd /usr/lib
 $ sudo mkdir -p x86_64-linux-gnu
@@ -165,9 +165,9 @@ $ sudo ln -s /usr/lib/arm-linux-gnueabihf/OGRE-1.9.0 /usr/lib/x86_64-linux-gnu
 sudo nano /opt/ros/kinetic/share/homer_robot_face/config/config.cfg
 ```
 * Mesh Filename : GiGo
-* Head Color : 1.0 1.0 1.0
-* Iris Color : 0.0 1.0 1.0
-* Outline Color : 0.0 0.0 0.0
+* Head Color : 1.0, 1.0, 1.0
+* Iris Color : 0.0, 1.0, 1.0
+* Outline Color : 0.0, 0.0, 0.0
 * Voice : male
 * Window Width : 400
 * Window Height : 450
