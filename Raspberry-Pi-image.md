@@ -19,7 +19,7 @@ In the guide we will
 Here we will download and install the image.
 - [ ] Download the lastest ROS image from the Ubiquity Robotics web site https://downloads.ubiquityrobotics.com/pi.html. The last image I used was 2018-06-27-ubiquity-xenial-lxde-raspberry-pi.img.xz
 - [ ] Unzip the image.
-- [ ] Format a 16GB SD card. I SD Card Formatter to format the card.
+- [ ] Format a 16GB SD card. I use SD Card Formatter to format the card.
 - [ ] Copy the unzipped image to the SD card. I use Win32DiskImager to create the image on an SD card.
 - [ ] Boot the Pi from the SD card. When the Raspberry Pi boots for the first time it resizes the file system to fill the SD card. This can make the first boot take some time.
 - [ ] Login to the Pi. The user name is 'ubuntu' and the password is 'ubuntu'.
