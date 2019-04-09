@@ -8,6 +8,8 @@
 | [3D Print Head Fixing Bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/head%20fixing.stl) | x1 | £0.30  |
 | [3D Print Head Pan Bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/pan%20bracket_vb.stl) | x1 | £0.19 |
 | [3D Print Head Tilt Arm](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/tilt%20arm_vb.stl) | x1 | £0.30  | 
+| [3D Print IMU bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/imu_bracket.stl) | x1 | £0.06 |
+| [3D Print Imu bracket support](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/imu_support.stl) | x4 | £0.06 |
 | [3D Print Rear Platform](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/smallRearPlatform.stl) | x1 | £0.85 |
 | [3D Print Rear Platform Standoff](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/platformStandoffs23.stl) | x4 | £0.60 |
 | [3D Print Speaker Bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/speaker_bracket.stl) | x1 | £0.08  |
