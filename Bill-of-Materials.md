@@ -35,7 +35,7 @@
 | [Mini Bluetooth Keyboard](https://www.amazon.co.uk/Remaxm-Rechargeable-Bluetooth-Keyboards-Raspberry/dp/B07M7VQVDJ/) | x1 | £7.51 |
 | [Miniature 5V Cooling Fan for Pi](https://thepihut.com/products/adafruit-miniature-5v-cooling-fan-for-raspberry-pi-and-other-computers)| x1  | £3.50 |
 | [Raspberry Pi 3 7" Touchscreen Display](https://thepihut.com/products/official-raspberry-pi-7-touchscreen-display)| x1  | £60.00 |
-| [Raspberry Pi 3, Model B, 1GB RAM](https://thepihut.com/collections/raspberry-pi/products/raspberry-pi-3-model-b)| x1  |  £32.00|
+| [Raspberry Pi 3, Model B+, 1GB RAM](https://thepihut.com/collections/raspberry-pi/products/raspberry-pi-3-model-b-plus)| x1  |  £34.00|
 | [Raspberry Pi Camera Board V2](https://www.modmypi.com/pis-and-peripherals-1139/raspberry-pi-camera-board-v2-8mp1080p)| x1  | £24.50 |
 | [Raspberry Pi Heatsink - Black](https://thepihut.com/products/raspberry-pi-heatsink)| x1  | £1 |
 | [RC Servo Futaba S3003](https://www.modmypi.com/raspberry-pi/robotics-and-motor-controllers-392/motors-1022/servo-motor-futaba-s3003-multi-purpose-standard-size) | x1  | £7.00 |
