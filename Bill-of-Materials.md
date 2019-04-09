@@ -54,10 +54,6 @@
 | Velcro Straps       |   |   | 
 | Veroboard - various |   |   |
 | [Wheel Pair in Black (105x50mm)](https://www.modmypi.com/motors-mounts-and-wheels-1140/wheel-pair-in-black-105mm-x-50mm-) | x1 | £11.99|
-| | | |
-| [Arduino Nano](https://uk.rs-online.com/web/p/products/6961667) | x1  |  £19.26 |
-| Pi/Nano USB Cable                                  | x1  |             |
-| OR | | |
 | [Teensy 3.5](https://shop.pimoroni.com/products/teensy-3-5-3-6) | x1 | £24.00 |
 | Teensy USB Cable | x1 |  |
 
