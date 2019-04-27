@@ -24,7 +24,11 @@ Here we will download and install the image.
 - [ ] Boot the Pi from the SD card. When the Raspberry Pi boots for the first time it resizes the file system to fill the SD card. This can make the first boot take some time.
 - [ ] Login to the Pi. The user name is 'ubuntu' and the password is 'ubuntu'.
 ### 2. Configure and update the image
-- [ ] The image comes with a WiFi access point. The SSID is ubiquityrobotXXXX where XXXX is part of the MAC address, the wifi password is robotseverywhere. Since I'm developing an house robot I prefer to connect to my home Wi-Fi. Disconnect the WiFi from the access point and connect to the home WiFi network. SSH is enabled so it is possible to remotley login.
+- [ ] The hostname of the image is ubiquityrobot. Edit the /etc/hostname file to change the hostname to the name of your robot
+```
+$ sudo nano /etc/hostname
+```
+- [ ] The image comes with a WiFi access point. The SSID is ubiquityrobotXXXX where XXXX is part of the MAC address, the wifi password is robotseverywhere. Since I'm developing an house robot I prefer to connect to my home Wi-Fi. Disconnect the WiFi from the access point and connect to the home WiFi network. SSH is enabled so it is possible to remotely login.
 - [ ] There is an Ubiquity Robotics script designed for their own robots. Disable the script with the following shell command.
 ```
 $ sudo systemctl disable magni-base
