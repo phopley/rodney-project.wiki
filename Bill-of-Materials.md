@@ -23,8 +23,8 @@
 | 6-32 UNC x 5/16 inch Pan Head Screws (Head Bracket to Load Bearing Block) | x8 |   |
 | 8 Ohm Speaker                                      | x1  |             |
 | AA Rechargeable Batteries                          | x10 |             |
-| Adafruit Momentary Push Button 16mm Black #1505 | x1 | |
-| Adafruit Momentary Push Button 16mm Yellow #1502 | x1 | |
+| [Adafruit Momentary Push Button 16mm Black #1505](https://thepihut.com/products/adafruit-16mm-panel-mount-momentary-pushbutton-black) | x1 | |
+| [Adafruit Momentary Push Button 16mm Yellow #1502](https://thepihut.com/products/adafruit-16mm-panel-mount-momentary-pushbutton-yellow) | x1 | £1.00 |
 | [Adafruit Mono 2.5W Class D Audio Amplifier PAM8302](https://thepihut.com/products/adafruit-mono-2-5w-class-d-audio-amplifier-pam8302) | x1  | £4          |
 | [Advanced Motor Bracket Mount (large)](https://www.modmypi.com/motors-mounts-and-wheels-1140/advanced-motor-bracket-mount-large)               | x2  | £7.98       |
 | Assorted 3-pin Female/Female cables                |     |             | 
