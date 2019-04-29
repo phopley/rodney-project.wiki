@@ -10,6 +10,7 @@
 | [3D Print Head Tilt Arm](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/tilt%20arm_vb.stl) | x1 | £0.30  | 
 | [3D Print IMU bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/imu_bracket.stl) | x1 | £0.06 |
 | [3D Print Imu bracket support](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/imu_support.stl) | x4 | £0.06 |
+| [3D Print Push Button Bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/push_button_bracket.stl) | x1 | |
 | [3D Print Rear Platform](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/smallRearPlatform.stl) | x1 | £0.85 |
 | [3D Print Rear Platform Standoff](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/platformStandoffs23.stl) | x4 | £0.60 |
 | [3D Print Speaker Bracket](https://github.com/phopley/rodney-project/blob/master/hardware/3D%20Prints/speaker_bracket.stl) | x1 | £0.08  |
@@ -22,6 +23,8 @@
 | 6-32 UNC x 5/16 inch Pan Head Screws (Head Bracket to Load Bearing Block) | x8 |   |
 | 8 Ohm Speaker                                      | x1  |             |
 | AA Rechargeable Batteries                          | x10 |             |
+| Adafruit Momentary Push Button 16mm Black #1505 | x1 | |
+| Adafruit Momentary Push Button 16mm Yellow #1502 | x1 | |
 | [Adafruit Mono 2.5W Class D Audio Amplifier PAM8302](https://thepihut.com/products/adafruit-mono-2-5w-class-d-audio-amplifier-pam8302) | x1  | £4          |
 | [Advanced Motor Bracket Mount (large)](https://www.modmypi.com/motors-mounts-and-wheels-1140/advanced-motor-bracket-mount-large)               | x2  | £7.98       |
 | Assorted 3-pin Female/Female cables                |     |             | 
@@ -42,6 +45,8 @@
 | [Raspberry Pi Heatsink - Black](https://thepihut.com/products/raspberry-pi-heatsink)| x1  | £1 |
 | [RC Servo Futaba S3003](https://www.modmypi.com/raspberry-pi/robotics-and-motor-controllers-392/motors-1022/servo-motor-futaba-s3003-multi-purpose-standard-size) | x1  | £7.00 |
 | [RC Servo Futaba S3305 Heavy Duty Metal Gear](https://www.servoshop.co.uk/index.php?pid=FUTS3305&area=Servo) | x1 | £36.99 |
+| Resistor 270 ohm, 0.25W | x1 | £0.11 |
+| Resistor 10K ohm, 0.25W | x1 | £0.11 |
 | [RPLidar A1](https://www.robotshop.com/uk/rplidar-a1m8-360-degree-laser-scanner-development-kit.html) | x1 | £93.54 |
 | RPLidar USB Cable | | |
 | Screw button head hex M2.5 x 16mm (fan bracket to Pi)    | x2    |             |
