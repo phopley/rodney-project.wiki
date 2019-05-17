@@ -2,6 +2,12 @@
 ## Introduction
 These steps will guide you through the process of installing and setting up the Rodney Robot software.
 
+In the guide we will
+* [Obtain and build the packages](https://github.com/phopley/rodney-project/wiki/Software-Setup#1-obtain-and-build-the-packages)
+* [Setup UDEV rules](https://github.com/phopley/rodney-project/wiki/Software-Setup#2-setup-udev-rules)
+* [Setup Apache2 web-server for remote control](https://github.com/phopley/rodney-project/wiki/Software-Setup#3-setup-apache2-web-server-for-remote-control)
+* [Setup to auto-start on login](https://github.com/phopley/rodney-project/wiki/Software-Setup#4-setup-to-auto-start-on-login)
+
 ## Steps
 ### 1. Obtain and build the packages
 The ROS rodney package is not only the main controlling package for the robot but it also includes some script files to help obtain and setup the other packages.
@@ -37,6 +43,20 @@ $ cd ~/rodney_ws/src/rodney/scripts
 $ ./create_udev_rules.sh
 ```
 ### 3. Setup Apache2 web-server for remote control
-TODO
+Here we will copy the files to server and configure the web server.
+- [ ] Run the following commands to copy the files to serve
+```
+$ sudo cp -a ~/rodney_ws/src/rodney/web_control/. /var/www/html/
+$ cd /var/www/html
+$ sudo mv index.html oldindex.html
+$ sudo mv rodneycontrol.html index.html
+```
+- [ ] Configure the server access from the internet
+```
+$ sudo nano /etc/apache2/sites-available/000-default.conf
+```
+Set "ServerName" to "rodneyrobot"
+Set "ServerAlias" to "www.example.com"
+- [ ] Configure Web address, DNS server and home router as required.
 ### 4. Setup to auto-start on login
 TODO
