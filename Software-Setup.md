@@ -51,7 +51,7 @@ $ cd /var/www/html
 $ sudo mv index.html oldindex.html
 $ sudo mv rodneycontrol.html index.html
 ```
-- [ ] Configure the server access from the internet
+- [ ] Configure the server access for the internet
 ```
 $ sudo nano /etc/apache2/sites-available/000-default.conf
 ```
