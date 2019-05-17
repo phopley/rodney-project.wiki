@@ -145,6 +145,7 @@ $ sudo apt install chromium-browser
 * System Tray
 * Indicator applets
 * Digital Clock
+* Application Launch Bar - Shutdown
 ### 6. Install Homer Robot Face
 The Homer Robot Face ROS package is used to display an animated robot face.
 - [ ] Install the homer_robot_face package
