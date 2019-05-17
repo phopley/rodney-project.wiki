@@ -5,7 +5,7 @@ These steps will guide you through the process of installing and setting up the 
 In the guide we will
 * [Obtain and copy the Ubiquity Robotics Pi image](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#1-obtain-and-copy-the-ubiquity-robotics-pi-image)
 * [Configure and update the image](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#2-configure-and-update-the-image)
-* [Install TensorFlow](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#3-install-tensorflow)
+* [(Optional) Install TensorFlow](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#3-install-tensorflow)
 * [Setup Bluetooth](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#4-setup-bluetooth)
 * [Configure the System](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#5-configure-the-system)
 * [Install Homer Robot Face](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#6-install-homer-robot-face)
@@ -40,7 +40,7 @@ $ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 $ sudo reboot now
 ```
-### 3. Install TensorFlow
+### 3. (Optional) Install TensorFlow
 TensorFlow and Proto buffers are used for object detection.
 - [ ] Install TensorFlow for Python 2.7 with the following commands: 
 
