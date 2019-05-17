@@ -55,7 +55,7 @@ $ sudo mv rodneycontrol.html index.html
 ```
 $ sudo nano /etc/apache2/sites-available/000-default.conf
 ```
-Set "ServerName" to "rodneyrobot"
+Set "ServerName" to "rodneyrobot"  
 Set "ServerAlias" to "www.example.com"
 - [ ] Configure Web address, DNS server and home router as required.
 ### 4. Setup to auto-start on login
