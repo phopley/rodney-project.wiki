@@ -29,7 +29,7 @@ Here we will download and install the image.
 $ sudo nano /etc/hostname
 ```
 - [ ] The image comes with a WiFi access point. The SSID is ubiquityrobotXXXX where XXXX is part of the MAC address, the wifi password is robotseverywhere. Since I'm developing an house robot I prefer to connect to my home Wi-Fi. Disconnect the WiFi from the access point and connect to the home WiFi network. SSH is enabled so it is possible to remotely login.
-- [ ] There is an Ubiquity Robotics script designed for their own robots. Disable the script with the following shell command.
+- [ ] There is an Ubiquity Robotics service designed for their own robots. Disable the service with the following shell command.
 ```
 $ sudo systemctl disable magni-base
 ```
