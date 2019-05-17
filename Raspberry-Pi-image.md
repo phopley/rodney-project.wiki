@@ -251,7 +251,7 @@ This can be installed with
 ```
 $ pip install simple-pid
 ```
-### 10. Install Apache2 Web Server
+### 11. Install Apache2 Web Server
 Rodney can be controlled from a web browser. In this step we will install the web server. It will be configured in the  [Software Setup](https://github.com/phopley/rodney-project/wiki/Software-Setup) section.
 - [ ] Install the Web Server with the following command.
 ```
