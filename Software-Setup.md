@@ -36,4 +36,4 @@ The Rodney robot uses a number of serial ports to communicate with parts of the 
 $ cd ~/rodney_ws/src/rodney/scripts
 $ ./create_udev_rules.sh
 ```
-### 3. 
+### 3. Setup to auto-start on login
