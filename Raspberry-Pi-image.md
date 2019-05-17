@@ -13,6 +13,7 @@ In the guide we will
 * [Install ROS pakages used by Rodney](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#8-install-ros-pakages-used-by-rodney)
 * [Setup a Swapfile](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#9-setup-a-swapfile)
 * [Install simple-pid](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#10-install-simple-pid)
+* [Install Apache2 Web Server](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#11-apache2-web-server)
 
 ## Steps
 ### 1. Obtain and copy the Ubiquity Robotics Pi image
@@ -250,3 +251,10 @@ This can be installed with
 ```
 $ pip install simple-pid
 ```
+### 10. Install Apache2 Web Server
+Rodney can be controlled from a web browser. In this step we will install the web server. It will be configured in the  [Software Setup](https://github.com/phopley/rodney-project/wiki/Software-Setup) section.
+- [ ] Install the Web Server with the following command.
+```
+sudo apt-get install apache2
+```
+- [ ] You can test it opening a browser on a machine on the same network as the robot and enter the address (http://rodneyrobot). The Apache2 Ubuntu Default Page should open in the browser. Note the hostname of the robot was changed to rodneyrobot in step 2 above.
