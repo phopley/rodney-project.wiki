@@ -59,4 +59,14 @@ Set "ServerName" to "rodneyrobot"
 Set "ServerAlias" to "www.example.com"
 - [ ] Configure Web address, DNS server and home router as required.
 ### 4. Setup to auto-start on login
-TODO
+Setup the user service to launch the Rodney robot software.
+```
+sudo cp ~/rodney_ws/src/rodney/scripts/rodney-base.service /etc/systemd/user
+systemctl --user enable rodney-base.service
+```
+Note when the system next restarts and you login the nodes that make up Rodney will be launched with the exception of homer robot face.
+To start and stop the nodes manually use:
+```
+$ systemctl --user start rodney-base.service
+$ systemctl --user stop rodney-base.service
+```
