@@ -13,7 +13,7 @@ In the guide we will
 * [Install ROS pakages used by Rodney](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#8-install-ros-pakages-used-by-rodney)
 * [Setup a Swapfile](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#9-setup-a-swapfile)
 * [Install simple-pid](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#10-install-simple-pid)
-* [Install Apache2 Web Server](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#11-apache2-web-server)
+* [Install Apache2 Web Server](https://github.com/phopley/rodney-project/wiki/Raspberry-Pi-image#11-install-apache2-web-server)
 
 ## Steps
 ### 1. Obtain and copy the Ubiquity Robotics Pi image
