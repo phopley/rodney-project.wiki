@@ -40,7 +40,8 @@ $ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 $ sudo reboot now
 ```
-### 3. (Optional) Install TensorFlow
+### 3. Install TensorFlow
+This is optional depending on required robot function.
 TensorFlow and Proto buffers are used for object detection.
 - [ ] Install TensorFlow for Python 2.7 with the following commands: 
 
