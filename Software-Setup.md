@@ -36,4 +36,7 @@ The Rodney robot uses a number of serial ports to communicate with parts of the 
 $ cd ~/rodney_ws/src/rodney/scripts
 $ ./create_udev_rules.sh
 ```
-### 3. Setup to auto-start on login
+### 3. Setup Apache2 web-server for remote control
+TODO
+### 4. Setup to auto-start on login
+TODO
