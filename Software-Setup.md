@@ -4,6 +4,7 @@ These steps will guide you through the process of installing and setting up the 
 
 In the guide we will
 * [Obtain and build the packages](https://github.com/phopley/rodney-project/wiki/Software-Setup#1-obtain-and-build-the-packages)
+* [Train the face recognition software or copy existing files]()
 * [Setup UDEV rules](https://github.com/phopley/rodney-project/wiki/Software-Setup#2-setup-udev-rules)
 * [Setup Apache2 web-server for remote control](https://github.com/phopley/rodney-project/wiki/Software-Setup#3-setup-apache2-web-server-for-remote-control)
 * [Setup to auto-start on login](https://github.com/phopley/rodney-project/wiki/Software-Setup#4-setup-to-auto-start-on-login)
@@ -35,14 +36,16 @@ $ ./createlinks.sh
 $ cd ~/rodney_ws/ 
 $ catkin_make
 ```
-### 2. Setup UDEV rules
+### 2.Train the face recognition software or copy existing files
+TODO
+### 3. Setup UDEV rules
 The Rodney robot uses a number of serial ports to communicate with parts of the hardware. Some devices have common names which can be confusing when more than one device has the same name. We can avoid this uncertainty by adding some udev rules which will create a set of symbolic links.
 - [ ] Run the following commands (in a new terminal) to run a script to set up the udev rules we require.
 ```
 $ cd ~/rodney_ws/src/rodney/scripts
 $ ./create_udev_rules.sh
 ```
-### 3. Setup Apache2 web-server for remote control
+### 4. Setup Apache2 web-server for remote control
 Here we will copy the files to server and configure the web server.
 - [ ] Run the following commands to copy the files to serve
 ```
@@ -58,7 +61,7 @@ $ sudo nano /etc/apache2/sites-available/000-default.conf
 Set "ServerName" to "rodneyrobot"  
 Set "ServerAlias" to "www.example.com"
 - [ ] Configure Web address, DNS server and home router as required.
-### 4. Setup to auto-start on login
+### 5. Setup to auto-start on login
 Setup the user service to launch the Rodney robot software.
 ```
 $ sudo cp ~/rodney_ws/src/rodney/scripts/rodney-base.service /etc/systemd/user
