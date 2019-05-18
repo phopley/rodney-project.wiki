@@ -4,7 +4,7 @@ These steps will guide you through the process of installing and setting up the 
 
 In the guide we will
 * [Obtain and build the packages](https://github.com/phopley/rodney-project/wiki/Software-Setup#1-obtain-and-build-the-packages)
-* [Train the face recognition software or copy existing files]()
+* [Train the face recognition software or copy existing files](https://github.com/phopley/rodney-project/wiki/Software-Setup#2-train-the-face-recognition-software-or-copy-existing-files)
 * [Setup UDEV rules](https://github.com/phopley/rodney-project/wiki/Software-Setup#2-setup-udev-rules)
 * [Setup Apache2 web-server for remote control](https://github.com/phopley/rodney-project/wiki/Software-Setup#3-setup-apache2-web-server-for-remote-control)
 * [Setup to auto-start on login](https://github.com/phopley/rodney-project/wiki/Software-Setup#4-setup-to-auto-start-on-login)
