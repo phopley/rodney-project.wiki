@@ -36,7 +36,7 @@ $ ./createlinks.sh
 $ cd ~/rodney_ws/ 
 $ catkin_make
 ```
-### 2.Train the face recognition software or copy existing files
+### 2. Train the face recognition software or copy existing files
 TODO
 ### 3. Setup UDEV rules
 The Rodney robot uses a number of serial ports to communicate with parts of the hardware. Some devices have common names which can be confusing when more than one device has the same name. We can avoid this uncertainty by adding some udev rules which will create a set of symbolic links.
